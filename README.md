@@ -28,7 +28,10 @@ Utah, fully remote since 2020 (full Eastern business hours from Mountain Time). 
 
 ## Infrastructure
 
-- **Home lab:** Ubuntu Server and Docker stack with VPN-isolated services and NetBird remote access, plus a masked, read-only diagnostic tool that gives AI agents least-privilege access to inspect the server without exposing secrets.
+- **Home lab deployment:** 7 Docker Compose stacks (12 containers) on hardened Ubuntu Server: key-only SSH, UFW default-deny, UUID-mounted storage with a mergerfs pool. Migrated from CasaOS to Dockge so compose files run exactly as written.
+- **Networking and domains:** a public service with no router port forwards. A self-hosted NetBird (WireGuard) reverse proxy on an Oracle Cloud VM terminates Let's Encrypt TLS and filters by country; DNS A and wildcard CNAME records route the domain to it; one-way mesh policies let the proxy reach a single home port. Admin interfaces are mesh-only.
+- **Traffic isolation:** download services run behind a VPN container with a kill switch and port forwarding.
+- **Least-privilege access for AI agents:** a diagnostic account with a forced-command SSH key, sudo limited to one script, server-side secret redaction that fails closed, and an audit log.
 
 ## Side projects
 
