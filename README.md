@@ -3,7 +3,7 @@
 **Senior software engineer: agentic AI systems and platform architecture.**
 C# / .NET · TypeScript / Angular · Python · Claude Code · MCP · LLM evals · RAG · Azure
 
-Utah, fully remote since 2020. I build production web platforms, and the agentic systems that help build them. My other repositories are private; this page summarizes what's in them.
+Utah, fully remote since 2020 (full Eastern business hours from Mountain Time). I build production web platforms, and the agentic systems that help build them. My other repositories are private; this page summarizes what's in them.
 
 ## Agentic engineering
 
